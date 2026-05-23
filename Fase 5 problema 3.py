@@ -15,3 +15,11 @@ inventario = [
     [104, "Sacos", 95, 300],
     [105, "Gorras", 150, 150]
 ]
+
+# Módulo (funcion) para calcular la cantidad a pedir
+def calcular_pedido(stock_actual, stock_minimo):
+
+    if stock_actual < stock_minimo:
+        return stock_minimo - stock_actual
+    else:
+        return 0
